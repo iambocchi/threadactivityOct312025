@@ -1,0 +1,14 @@
+C:\Users\Elvhie\OneDrive\Documents\aacomprogACTIVITYCHANGING\bin\Debug\net9.0\aacomprogACTIVITYCHANGING.exe
+C:\Users\Elvhie\OneDrive\Documents\aacomprogACTIVITYCHANGING\bin\Debug\net9.0\aacomprogACTIVITYCHANGING.deps.json
+C:\Users\Elvhie\OneDrive\Documents\aacomprogACTIVITYCHANGING\bin\Debug\net9.0\aacomprogACTIVITYCHANGING.runtimeconfig.json
+C:\Users\Elvhie\OneDrive\Documents\aacomprogACTIVITYCHANGING\bin\Debug\net9.0\aacomprogACTIVITYCHANGING.dll
+C:\Users\Elvhie\OneDrive\Documents\aacomprogACTIVITYCHANGING\bin\Debug\net9.0\aacomprogACTIVITYCHANGING.pdb
+C:\Users\Elvhie\OneDrive\Documents\aacomprogACTIVITYCHANGING\obj\Debug\net9.0\aacomprogACTIVITYCHANGING.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Elvhie\OneDrive\Documents\aacomprogACTIVITYCHANGING\obj\Debug\net9.0\aacomprogACTIVITYCHANGING.AssemblyInfoInputs.cache
+C:\Users\Elvhie\OneDrive\Documents\aacomprogACTIVITYCHANGING\obj\Debug\net9.0\aacomprogACTIVITYCHANGING.AssemblyInfo.cs
+C:\Users\Elvhie\OneDrive\Documents\aacomprogACTIVITYCHANGING\obj\Debug\net9.0\aacomprogACTIVITYCHANGING.csproj.CoreCompileInputs.cache
+C:\Users\Elvhie\OneDrive\Documents\aacomprogACTIVITYCHANGING\obj\Debug\net9.0\aacomprogACTIVITYCHANGING.dll
+C:\Users\Elvhie\OneDrive\Documents\aacomprogACTIVITYCHANGING\obj\Debug\net9.0\refint\aacomprogACTIVITYCHANGING.dll
+C:\Users\Elvhie\OneDrive\Documents\aacomprogACTIVITYCHANGING\obj\Debug\net9.0\aacomprogACTIVITYCHANGING.pdb
+C:\Users\Elvhie\OneDrive\Documents\aacomprogACTIVITYCHANGING\obj\Debug\net9.0\aacomprogACTIVITYCHANGING.genruntimeconfig.cache
+C:\Users\Elvhie\OneDrive\Documents\aacomprogACTIVITYCHANGING\obj\Debug\net9.0\ref\aacomprogACTIVITYCHANGING.dll
